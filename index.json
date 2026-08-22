@@ -35,6 +35,23 @@
           "legacyFiles": {}
         }
       }
+    },
+    "pseny7.vrc.vrcfury.blendshape-link-helper": {
+      "versions": {
+        "1.0.0": {
+          "name": "pseny7.vrc.vrcfury.blendshape-link-helper",
+          "displayName": "VRCFury BlendShape Link Helper (自动形态键绑定)",
+          "version": "1.0.0",
+          "description": "专为 VRChat 模型改模打造的智能 VRCFury BlendShape Link 一键绑定与形态键连线工具。支持 Hierarchy 右键一键绑定、智能识别身体网格、单复数/同义词/前缀自动连线与可视化配置面板。",
+          "unity": "2019.4",
+          "url": "https://github.com/psenY/VRCFuryBlendShapeLinkHelper/releases/download/v1.0.0/pseny7.vrc.vrcfury.blendshape-link-helper-1.0.0.zip",
+          "vpmDependencies": {
+            "com.vrcfury.vrcfury": ">=1.0.0"
+          },
+          "legacyFolders": {},
+          "legacyFiles": {}
+        }
+      }
     }
   }
 }

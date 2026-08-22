@@ -37,6 +37,24 @@ const PACKAGES = {
     license: "GPL-3.0",
     licensesUrl: "https://github.com/psenY/VRCPackageInspector/blob/main/LICENSE",
   },
+  "pseny7.vrc.vrcfury.blendshape-link-helper": {
+    name: "pseny7.vrc.vrcfury.blendshape-link-helper",
+    displayName: "VRCFury BlendShape Link Helper (自动形态键绑定)",
+    description: "专为 VRChat 模型改模打造的智能 VRCFury BlendShape Link 一键绑定与形态键连线工具。支持 Hierarchy 右键一键绑定、智能识别身体网格、单复数/同义词/前缀自动连线与可视化配置面板。",
+    version: "1.0.0",
+    author: {
+      name: "psenY7",
+      url: "https://github.com/psenY",
+    },
+    dependencies: {
+      "com.vrcfury.vrcfury": ">=1.0.0",
+    },
+    keywords: [
+      "vrchat", "avatar", "vrcfury", "blendshape", "clothing", "shapekey", "outfit", "auto-setup"
+    ],
+    license: "GPL-3.0",
+    licensesUrl: "https://github.com/psenY/VRCFuryBlendShapeLinkHelper/blob/main/LICENSE",
+  },
 };
 
 const setTheme = () => {
