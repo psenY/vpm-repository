@@ -43,6 +43,7 @@
 | **🦴 VRC PhysBone Merger** | `pseny7.vrc.physbone-merger` | `1.2.0` | 纯非破坏性 VRChat 动骨合并与性能优化工具。支持零风险严格策略、智能碰撞体去重、Hierarchy 动骨数量徽章、实时性能等级预测及上传极晚期自动构建。 | [GitHub](https://github.com/psenY/VRCPhysBoneMerger) |
 | **📦 VRC Package Inspector** | `pseny7.vrc.packageinspector` | `1.1.0` | UnityPackage 极速免导入资源与动骨分析器。基于零磁盘纯内存管道流引擎，无需解压即可秒速探查包内 Prefab、PhysBone、DynamicBone、材质及层级文件树。 | [GitHub](https://github.com/psenY/VRCPackageInspector) |
 | **👗 VRCFury BlendShape Link Helper** | `pseny7.vrc.vrcfury.blendshape-link-helper` | `1.0.0` | 智能 VRCFury BlendShape Link 一键绑定与形态键连线工具。支持 Hierarchy 右键一键绑定、智能识别身体网格、单复数/同义词/前缀自动连线与可视化配置面板。 | [GitHub](https://github.com/psenY/VRCFuryBlendShapeLinkHelper) |
+| **🗂️ VRC ND Menu Manager** | `pseny7.vrc.nd-menu-manager` | `1.0.0` | 专为 VRChat 设计的非破坏性改模菜单与状态机生成向导。具备一键批量向导、智能增量追加、3D 隔离渲染视窗及 256 位参数预算监控与诊断中心。 | [GitHub](https://github.com/psenY/VRCNDMenuManager) |
 
 ---
 
@@ -61,6 +62,10 @@
 - **VRCFury BlendShape Link Helper**：
   ```text
   https://github.com/psenY/VRCFuryBlendShapeLinkHelper.git
+  ```
+- **VRC ND Menu Manager**：
+  ```text
+  https://github.com/psenY/VRCNDMenuManager.git
   ```
 
 ---

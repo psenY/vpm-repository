@@ -52,6 +52,24 @@
           "legacyFiles": {}
         }
       }
+    },
+    "pseny7.vrc.nd-menu-manager": {
+      "versions": {
+        "1.0.0": {
+          "name": "pseny7.vrc.nd-menu-manager",
+          "displayName": "VRC ND Menu Manager (非破坏性改模菜单管理器)",
+          "version": "1.0.0",
+          "description": "A modern non-destructive VRChat Expressions Menu & Parameters manager and generator based on NDMF and UI Toolkit. Features 1-click wizard, smart incremental outfit append, 3D isolation preview, and 256-bit parameter inspector.",
+          "unity": "2022.3",
+          "url": "https://github.com/psenY/VRCNDMenuManager/releases/download/v1.0.0/pseny7.vrc.nd-menu-manager-1.0.0.zip",
+          "vpmDependencies": {
+            "nadena.dev.ndmf": ">=1.4.0",
+            "com.vrchat.avatars": ">=3.5.0"
+          },
+          "legacyFolders": {},
+          "legacyFiles": {}
+        }
+      }
     }
   }
 }

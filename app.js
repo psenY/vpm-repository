@@ -55,6 +55,25 @@ const PACKAGES = {
     license: "GPL-3.0",
     licensesUrl: "https://github.com/psenY/VRCFuryBlendShapeLinkHelper/blob/main/LICENSE",
   },
+  "pseny7.vrc.nd-menu-manager": {
+    name: "pseny7.vrc.nd-menu-manager",
+    displayName: "VRC ND Menu Manager (非破坏性改模菜单管理器)",
+    description: "基于 NDMF 与 UI Toolkit 的 VRChat 现代非破坏性菜单与动画状态机自动化管理器。具备一键批量向导、智能增量追加、3D 隔离渲染视窗及 256 位参数预算监控与诊断中心。",
+    version: "1.0.0",
+    author: {
+      name: "psenY7",
+      url: "https://github.com/psenY",
+    },
+    dependencies: {
+      "nadena.dev.ndmf": ">=1.4.0",
+      "com.vrchat.avatars": ">=3.5.0",
+    },
+    keywords: [
+      "vrchat", "avatar", "ndmf", "menu", "expressions-menu", "non-destructive", "wizard", "animator", "toggle"
+    ],
+    license: "GPL-3.0",
+    licensesUrl: "https://github.com/psenY/VRCNDMenuManager/blob/main/LICENSE",
+  },
 };
 
 const setTheme = () => {
