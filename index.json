@@ -1,4 +1,4 @@
-{
+﻿{
   "name": "psenY7 VRC Tools Repository",
   "id": "com.pseny7.vrc.repository",
   "url": "https://pseny.github.io/vpm-repository/index.json",
@@ -6,65 +6,15 @@
   "packages": {
     "pseny7.vrc.physbone-merger": {
       "versions": {
-        "1.2.0": {
+        "1.2.1": {
           "name": "pseny7.vrc.physbone-merger",
           "displayName": "VRC PhysBone Merger (动骨自动合并组件)",
-          "version": "1.2.0",
-          "description": "A high-performance, non-destructive VRChat PhysBone merging and optimization tool. Features zero-risk preset strategies, performance rank preview, collider deduplication, hierarchy count badges, and late build hook integration.",
+          "version": "1.2.1",
+          "description": "A high-performance, non-destructive VRChat PhysBone merging and optimization tool. Features zero-risk preset strategies, performance rank preview, collider deduplication, and late build hook integration.",
           "unity": "2019.4",
-          "url": "https://github.com/psenY/VRCPhysBoneMerger/releases/download/v1.2.0/pseny7.vrc.physbone-merger-1.2.0.zip",
+          "url": "https://github.com/psenY/VRCPhysBoneMerger/releases/download/v1.2.1/pseny7.vrc.physbone-merger-1.2.1.zip",
           "vpmDependencies": {
             "com.vrchat.avatars": ">=3.4.0"
-          },
-          "legacyFolders": {},
-          "legacyFiles": {}
-        }
-      }
-    },
-    "pseny7.vrc.packageinspector": {
-      "versions": {
-        "1.1.0": {
-          "name": "pseny7.vrc.packageinspector",
-          "displayName": "VRC Package Inspector (UnityPackage 极速预览与动骨分析器)",
-          "version": "1.1.0",
-          "description": "Blazing-fast zero-import inspector and stream analyzer for .unitypackage, .zip, and .rar archives with VRChat PhysBone, DynamicBone, mesh, and directory tree inspection.",
-          "unity": "2019.4",
-          "url": "https://github.com/psenY/VRCPackageInspector/releases/download/v1.1.0/pseny7.vrc.packageinspector-1.1.0.zip",
-          "vpmDependencies": {},
-          "legacyFolders": {},
-          "legacyFiles": {}
-        }
-      }
-    },
-    "pseny7.vrc.vrcfury.blendshape-link-helper": {
-      "versions": {
-        "1.0.0": {
-          "name": "pseny7.vrc.vrcfury.blendshape-link-helper",
-          "displayName": "VRCFury BlendShape Link Helper (自动形态键绑定)",
-          "version": "1.0.0",
-          "description": "专为 VRChat 模型改模打造的智能 VRCFury BlendShape Link 一键绑定与形态键连线工具。支持 Hierarchy 右键一键绑定、智能识别身体网格、单复数/同义词/前缀自动连线与可视化配置面板。",
-          "unity": "2019.4",
-          "url": "https://github.com/psenY/VRCFuryBlendShapeLinkHelper/releases/download/v1.0.0/pseny7.vrc.vrcfury.blendshape-link-helper-1.0.0.zip",
-          "vpmDependencies": {
-            "com.vrcfury.vrcfury": ">=1.0.0"
-          },
-          "legacyFolders": {},
-          "legacyFiles": {}
-        }
-      }
-    },
-    "pseny7.vrc.nd-menu-manager": {
-      "versions": {
-        "1.0.0": {
-          "name": "pseny7.vrc.nd-menu-manager",
-          "displayName": "VRC ND Menu Manager (非破坏性改模菜单管理器)",
-          "version": "1.0.0",
-          "description": "A modern non-destructive VRChat Expressions Menu & Parameters manager and generator based on NDMF and UI Toolkit. Features 1-click wizard, smart incremental outfit append, 3D isolation preview, and 256-bit parameter inspector.",
-          "unity": "2022.3",
-          "url": "https://github.com/psenY/VRCNDMenuManager/releases/download/v1.0.0/pseny7.vrc.nd-menu-manager-1.0.0.zip",
-          "vpmDependencies": {
-            "nadena.dev.ndmf": ">=1.4.0",
-            "com.vrchat.avatars": ">=3.5.0"
           },
           "legacyFolders": {},
           "legacyFiles": {}
