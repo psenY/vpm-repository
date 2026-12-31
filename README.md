@@ -40,10 +40,10 @@
 
 | 插件名称 | Package ID | 最新版本 | 核心功能简介 | 仓库链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| **🦴 VRC PhysBone Merger** | `pseny7.vrc.physbone-merger` | `1.2.0` | 纯非破坏性 VRChat 动骨合并与性能优化工具。支持零风险严格策略、智能碰撞体去重、Hierarchy 动骨数量徽章、实时性能等级预测及上传极晚期自动构建。 | [GitHub](https://github.com/psenY/VRCPhysBoneMerger) |
-| **📦 VRC Package Inspector** | `pseny7.vrc.packageinspector` | `1.1.0` | UnityPackage 极速免导入资源与动骨分析器。基于零磁盘纯内存管道流引擎，无需解压即可秒速探查包内 Prefab、PhysBone、DynamicBone、材质及层级文件树。 | [GitHub](https://github.com/psenY/VRCPackageInspector) |
-| **👗 VRCFury BlendShape Link Helper** | `pseny7.vrc.vrcfury.blendshape-link-helper` | `1.0.0` | 智能 VRCFury BlendShape Link 一键绑定与形态键连线工具。支持 Hierarchy 右键一键绑定、智能识别身体网格、单复数/同义词/前缀自动连线与可视化配置面板。 | [GitHub](https://github.com/psenY/VRCFuryBlendShapeLinkHelper) |
-| **🗂️ VRC ND Menu Manager** | `pseny7.vrc.nd-menu-manager` | `1.0.0` | 专为 VRChat 设计的非破坏性改模菜单与状态机生成向导。具备一键批量向导、智能增量追加、3D 隔离渲染视窗及 256 位参数预算监控与诊断中心。 | [GitHub](https://github.com/psenY/VRCNDMenuManager) |
+| **🦴 VRC PhysBone Merger** | `pseny7.vrc.physbone-merger` | `2.0.0` | 纯非破坏性 VRChat 动骨合并与性能优化工具。v2.0.0 支持 NDMF `BuildPhase.Optimizing`、防双重执行 SDK 回退、Animator/ToggleRoot 隔离、曲线深度等价、128/256 自动拆分与 PC/Quest 性能预览。 | [GitHub](https://github.com/psenY/VRCPhysBoneMerger) |
+| **📦 VRC Package Inspector** | `pseny7.vrc.packageinspector` | `2.0.0` | 免导入流式资源与动骨分析器。v2.0.0 支持 POSIX/GNU/PAX TAR、Zip Slip 与压缩炸弹防护、VRChat/VRCFury/MA/AAO YAML 分析、VRAM 估算、ProjectDiff 与保留 `.meta` 的选择性导入。 | [GitHub](https://github.com/psenY/VRCPackageInspector) |
+| **👗 VRCFury BlendShape Link Helper** | `pseny7.vrc.vrcfury.blendshape-link-helper` | `2.0.0` | 安全极性防护的 VRCFury BlendShape Link v1 自动绑定工具。v2.0.0 支持中英日 BOOTH 命名匹配、反义词与 L/R 隔离、口型/表情过滤、匈牙利最优一对一匹配、实时预览与批量扫描。 | [GitHub](https://github.com/psenY/VRCFuryBlendShapeLinkHelper) |
+| **🗂️ VRC ND Menu Manager** | `pseny7.vrc.nd-menu-manager` | `2.0.0` | 基于 NDMF 与 UI Toolkit 的非破坏性改模菜单与状态机生成向导。v2.0.0 全面模块化，支持 NDMF `1.14+` 合规构建、Write Defaults 自动检测、Int 打包与递归自动分页。 | [GitHub](https://github.com/psenY/VRCNDMenuManager) |
 
 ---
 

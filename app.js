@@ -6,8 +6,8 @@ const PACKAGES = {
   "pseny7.vrc.physbone-merger": {
     name: "pseny7.vrc.physbone-merger",
     displayName: "VRC PhysBone Merger (动骨合并与压缩工具)",
-    description: "专为 VRChat 设计的高性能、非破坏性 (Non-Destructive) 动骨合并与优化工具。支持零风险严格匹配、智能碰撞体去重、实时性能等级预测及上传极晚期自动构建。",
-    version: "1.2.7",
+    description: "专为 VRChat 设计的高性能、非破坏性 (Non-Destructive) 动骨合并与优化工具。v2.0.0 支持 NDMF BuildPhase.Optimizing、防双重执行 SDK 回退、Animator/ToggleRoot 隔离、曲线深度等价、128/256 自动拆分与 PC/Quest 性能预览。",
+    version: "2.0.0",
     author: {
       name: "psenY7",
       url: "https://github.com/psenY",
@@ -24,8 +24,8 @@ const PACKAGES = {
   "pseny7.vrc.packageinspector": {
     name: "pseny7.vrc.packageinspector",
     displayName: "VRC Package Inspector (UnityPackage 极速预览与动骨分析器)",
-    description: "无需导入工程与零磁盘垃圾，直接在 Unity 内秒速探查 .unitypackage、ZIP、RAR 归档内的 Prefab、PhysBone、DynamicBone、材质及层级文件树。",
-    version: "1.1.0",
+    description: "免导入流式资源与动骨分析器。v2.0.0 支持 POSIX/GNU/PAX TAR、Zip Slip 与压缩炸弹防护、VRChat/VRCFury/MA/AAO YAML 分析、VRAM 估算、ProjectDiff 与保留 .meta 的选择性导入。",
+    version: "2.0.0",
     author: {
       name: "psenY7",
       url: "https://github.com/psenY",
@@ -40,8 +40,8 @@ const PACKAGES = {
   "pseny7.vrc.vrcfury.blendshape-link-helper": {
     name: "pseny7.vrc.vrcfury.blendshape-link-helper",
     displayName: "VRCFury BlendShape Link Helper (自动形态键绑定)",
-    description: "专为 VRChat 模型改模打造的智能 VRCFury BlendShape Link 一键绑定与形态键连线工具。支持 Hierarchy 右键一键绑定、智能识别身体网格、单复数/同义词/前缀自动连线与可视化配置面板。",
-    version: "1.0.0",
+    description: "安全极性防护的 VRCFury BlendShape Link v1 自动绑定工具。v2.0.0 支持中英日 BOOTH 命名匹配、反义词与 L/R 隔离、口型/表情过滤、匈牙利最优一对一匹配、实时预览与批量扫描。",
+    version: "2.0.0",
     author: {
       name: "psenY7",
       url: "https://github.com/psenY",
@@ -58,8 +58,8 @@ const PACKAGES = {
   "pseny7.vrc.nd-menu-manager": {
     name: "pseny7.vrc.nd-menu-manager",
     displayName: "VRC ND Menu Manager (非破坏性改模菜单管理器)",
-    description: "基于 NDMF 与 UI Toolkit 的 VRChat 现代非破坏性菜单与动画状态机自动化管理器。具备一键批量向导、智能增量追加、3D 隔离渲染视窗及 256 位参数预算监控与诊断中心。",
-    version: "1.0.0",
+    description: "基于 NDMF 与 UI Toolkit 的 VRChat 现代非破坏性菜单与动画状态机自动化管理器。v2.0.0 全面模块化，支持 NDMF 1.14+ 合规构建、Write Defaults 自动检测、Int 打包与递归自动分页。",
+    version: "2.0.0",
     author: {
       name: "psenY7",
       url: "https://github.com/psenY",
